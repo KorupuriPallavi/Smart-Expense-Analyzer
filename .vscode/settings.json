@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "d:\\SmartExpenseAnalyzer\\lib\\mysql-connector-j-26.10.0.jar"
+    ],
+    "java.project.sourcePaths": [
+        "."
+    ]
+}
