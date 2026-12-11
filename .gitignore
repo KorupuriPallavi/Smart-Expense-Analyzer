@@ -1,0 +1,8 @@
+# Java compiled files
+*.class
+
+# MySQL JDBC driver
+*.jar
+
+# Environment files
+.env
